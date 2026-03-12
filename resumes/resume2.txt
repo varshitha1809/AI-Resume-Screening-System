@@ -1,0 +1,5 @@
+Jane Smith
+Software Engineer
+
+Skills: Java, Spring Boot, MySQL, REST APIs
+Experience: 2 years in backend development

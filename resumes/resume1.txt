@@ -1,0 +1,5 @@
+John Doe
+Python Developer
+
+Skills: Python, scikit-learn, pandas, numpy, machine learning, data analysis
+Experience: 3 years in data science and ML projects

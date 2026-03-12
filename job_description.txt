@@ -1,0 +1,3 @@
+We are looking for a Python Developer with experience in machine learning and data science.
+Required skills: Python, scikit-learn, pandas, numpy, NLP, data analysis.
+Experience with TensorFlow or PyTorch is a plus.
